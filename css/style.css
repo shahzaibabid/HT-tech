@@ -1,0 +1,46 @@
+/* Brand colours: yahan se badlein */
+:root,[data-bs-theme=dark]{--midnight:#080D18;--navy:#111D32;--electric:#1677FF;--cyan:#28B8FF;--ice:#EAF2FF;--steel:#8495AD;
+--bs-body-bg:var(--midnight);--bs-body-color:var(--ice);--bs-body-font-family:Manrope,"Segoe UI",sans-serif}
+h1,h2,h3,.brand{font-family:Sora,"Segoe UI",sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,5.5vw,4.3rem);font-weight:600;line-height:1.08}
+h2{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:600}h3{font-size:1.25rem}
+p{color:var(--steel);line-height:1.75}
+.navbar{background:rgb(8 13 24/.92);border-bottom:1px solid rgb(132 148 173/.18)}
+.brand img,.visual img{mix-blend-mode:screen}
+.nav-link{color:var(--ice)}.nav-link:hover,.nav-link.active{color:var(--cyan)!important}
+.section{padding:6rem 0}
+.hero{background:radial-gradient(ellipse at 80% 40%,rgb(22 119 255/.22),transparent 60%);padding:6rem 0}
+.visual img{width:100%;-webkit-mask-image:radial-gradient(closest-side,#000 65%,transparent);mask-image:radial-gradient(closest-side,#000 65%,transparent)}
+.btn-brand{background:var(--electric);color:var(--midnight);font-weight:600;padding:.8rem 1.6rem}
+.btn-brand:hover{background:var(--cyan);color:var(--midnight)}
+.row-line{border-top:1px solid rgb(132 148 173/.22);padding:2rem 0;transition:border-color .3s}
+.row-line:hover{border-color:var(--cyan)}
+.panel{background:var(--navy);border-radius:1rem;padding:3rem}
+.form-control{background:var(--midnight);border-color:rgb(132 148 173/.4);padding:.8rem}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+
+/* Futuristic layer */
+main{overflow-x:clip}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--electric),var(--cyan));z-index:2000}
+.hx{position:relative;min-height:90vh;display:flex;align-items:center}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.shine{background:linear-gradient(100deg,var(--ice) 35%,var(--cyan) 50%,var(--ice) 65%) 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.core{position:relative;aspect-ratio:1;display:grid;place-items:center;perspective:900px}
+.core i{position:absolute;inset:3%;border-radius:50%;border:1px solid rgb(40 184 255/.25);border-top:2px solid var(--cyan);animation:spin 9s linear infinite;box-shadow:0 0 40px rgb(22 119 255/.2)}
+.core i:nth-child(2){inset:11%;animation-duration:14s;animation-direction:reverse}.core i:nth-child(3){inset:19%;animation-duration:6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{overflow:hidden;border-block:1px solid rgb(132 148 173/.2);padding:1.2rem 0}
+.marquee>div{display:flex;width:max-content;animation:run 28s linear infinite}
+.marquee span{font:600 1.6rem Sora,sans-serif;color:var(--steel);padding:0 2.5rem;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+.tile{display:block;height:100%;padding:2rem;border-radius:1.25rem;text-decoration:none;color:var(--ice);border:1px solid rgb(132 148 173/.2);background:radial-gradient(350px at var(--x,-300px) var(--y,-300px),rgb(40 184 255/.2),transparent),rgb(17 29 50/.6);transition:border-color .3s,transform .3s}
+.tile:hover{border-color:var(--cyan);transform:translateY(-6px)}
+.ico{display:inline-block;font-size:1.8rem;color:var(--cyan);margin-bottom:2.5rem}
+.stack{position:sticky;background:var(--navy);border:1px solid rgb(40 184 255/.3);border-radius:1.25rem;padding:2.5rem;margin-bottom:2rem;min-height:190px;box-shadow:0 -10px 30px var(--midnight)}
+.side{position:sticky;top:130px}
+.accordion{--bs-accordion-bg:transparent;--bs-accordion-active-bg:var(--navy);--bs-accordion-active-color:var(--cyan)}
+.foot{background:#050912;border-top:1px solid rgb(40 184 255/.35)}
+.foot h3{font-size:1rem}.foot ul{list-style:none;padding:0;line-height:2.2}.foot a{color:var(--steel);text-decoration:none}.foot a:hover{color:var(--cyan)}.foot .btn-brand{color:var(--midnight)}
+.giant{font:600 clamp(3rem,15vw,12rem)/1.1 Sora,sans-serif;text-align:center;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgb(40 184 255/.35)}
+@media(prefers-reduced-motion:reduce){.shine,.core i,.marquee>div{animation:none}}
